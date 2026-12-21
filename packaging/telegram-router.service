@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram router for Claude Code chats
+
+[Service]
+Type=simple
+ExecStart=@REPO@/bin/telegram-router run
+Environment=PATH=%h/.bun/bin:/usr/local/bin:/usr/bin:/bin
+Restart=on-failure
+RestartSec=2
+LogRateLimitIntervalSec=30
+LogRateLimitBurst=200
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

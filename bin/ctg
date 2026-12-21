@@ -1,0 +1,85 @@
+#!/usr/bin/env bash
+# Start a Claude Code chat with the tgrouter channel in its own tmux session, then attach.
+set -euo pipefail
+
+# ctg_project_name <dir>: basename sanitised to [A-Za-z0-9_-]
+ctg_project_name() {
+  local n
+  n=$(basename -- "$1")
+  printf '%s' "${n//[^A-Za-z0-9_-]/_}"
+}
+
+# ctg_session_name <project>: ctg-<project>-<n>, smallest free n >= 1 (uses `tmux has-session`)
+ctg_session_name() {
+  local n=1
+  while tmux -L ctg has-session -t "=ctg-$1-$n" 2>/dev/null; do n=$((n + 1)); done
+  printf 'ctg-%s-%s' "$1" "$n"
+}
+
+# ctg_topic_name <dir> <session>: the router's topic name (topicName() in src/router/topics.ts): raw basename, " <n>" when n > 1
+ctg_topic_name() {
+  local base n suffix=""
+  base=$(basename -- "$1")
+  [ -n "$base" ] && [ "$base" != / ] || base=chat
+  n=${2##*-}
+  [ "$n" -gt 1 ] && suffix=" $n"
+  # cut in UTF-16 units like cut() in src/shared/text.ts (an astral char counts 2, is never split)
+  local LC_ALL=C.UTF-8 max=$((128 - ${#suffix})) i u=0 cp out=""
+  for ((i = 0; i < ${#base}; i++)); do
+    printf -v cp '%d' "'${base:i:1}"
+    (( u += cp > 65535 ? 2 : 1 ))
+    (( u > max )) && break
+    out+=${base:i:1}
+  done
+  printf '%s%s' "$out" "$suffix"
+}
+
+# ctg_socket_path: same rule as socketPath() in src/shared/paths.ts
+ctg_socket_path() {
+  local dir=${XDG_RUNTIME_DIR:-}
+  case "$dir" in /*) ;; *) dir="/run/user/$(id -u)" ;; esac
+  printf '%s/telegram-router.sock' "$dir"
+}
+
+# ctg_ensure_router: start the router via systemd only once switch.sh enabled the unit (before that the unit
+# is installed but off); not enabled = do not start it, the plugin degrades without a router
+ctg_ensure_router() {
+  local sock i
+  sock=$(ctg_socket_path)
+  [ -S "$sock" ] && return 0
+  systemctl --user is-enabled -q telegram-router >/dev/null 2>&1 || return 0
+  systemctl --user start telegram-router >/dev/null 2>&1 || true
+  for i in $(seq 50); do
+    [ -S "$sock" ] && return 0
+    sleep 0.1
+  done
+  echo "ctg: il router Telegram non è attivo e non parte (systemctl --user status telegram-router; journalctl --user -u telegram-router)" >&2
+  return 1
+}
+
+ctg_main() {
+  local repo top session pane i
+  ctg_ensure_router || exit 1
+  repo=$(dirname "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")")
+  top=$(git rev-parse --show-toplevel 2>/dev/null || printf '%s' "$PWD")
+  # Two ctg at once can pick the same n: new-session then fails, so recompute and retry.
+  for i in 1 2 3 4 5; do
+    session=$(ctg_session_name "$(ctg_project_name "$top")")
+    pane=$(tmux -L ctg -f "$repo/packaging/tmux.conf" new-session -d -P -F '#{pane_id}' -s "$session" -c "$PWD" -- \
+      claude --name "$(ctg_topic_name "$top" "$session")" --plugin-dir "$repo/plugin" \
+      --dangerously-load-development-channels plugin:tgrouter@inline "$@" 2>/dev/null) && break
+    pane=""
+  done
+  [ -n "$pane" ] || { echo "ctg: could not create a tmux session" >&2; exit 1; }
+  if command -v bun >/dev/null 2>&1; then
+    # The pane id (%N) is unambiguous; a session name prefix-matches and gets reused.
+    bun "$repo/src/cli/ctg-watch.ts" ctg "$pane" >/dev/null 2>&1 &
+    disown
+  else
+    echo "ctg: bun not found, confirm the dev-channel warning manually" >&2
+  fi
+  # Unsetting TMUX allows attaching from inside another tmux server.
+  TMUX='' exec tmux -L ctg attach -t "=$session"
+}
+
+[ -n "${CTG_SOURCE_ONLY:-}" ] || ctg_main "$@"

@@ -1,0 +1,50 @@
+
+ ▐▛███▛█   Claude Code v2.1.347
+▝▜██████▀  Haiku 5.5 · Claude API
+ ▝▝   ▝▝   ~/x
+
+
+❯ Use the AskUserQuestion tool right now with exactly this and nothing else:
+  ONE question 'Pick toppings?' header 'Toppings', multiSelect true, options
+  Cheese, Olives, Ham (short descriptions). Do not answer anything afterwards.
+
+● Answered Claude's questions:
+  ⎿  · Pick toppings? → Cheese, Ham
+
+● Hai scelto Cheese e Ham per i topping.
+
+✻ Crunched for 4s · done 12:58 AM
+
+❯ Use the AskUserQuestion tool right now with exactly this and nothing else:
+  ONE question 'Pick sides?' header 'Sides', multiSelect true, options Fries,
+  Salad, Soup (short descriptions). Do not answer anything afterwards.
+
+● Declined to answer Claude's questions:
+  ⎿  · Pick sides? (Fries / Salad / Soup)
+
+❯ Use the AskUserQuestion tool right now with exactly this and nothing else:
+  ONE question 'Pick drinks?' header 'Drinks', multiSelect true, options Tea,
+  Coffee, Water (short descriptions). Do not answer anything afterwards.
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Ask · Drinks
+
+  Pick drinks?
+  ❯ 1. [ ] Tea
+           Hot or iced tea
+    2. [ ] Coffee
+           Espresso or filter coffee
+    3. [ ] Water
+           Still or sparkling water
+    4. [✔] Type something else
+       Submit
+
+  ↑/↓ to navigate · space to toggle · esc to cancel

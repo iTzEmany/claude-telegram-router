@@ -1,0 +1,16 @@
+❯ <redacted prompt>
+
+● <redacted reply>
+
+▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
+  Resume session
+  ╭──────────────────────────────────────────────────────────────────────────╮
+  │ ⌕ Search…                                                                │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+    work
+
+  ❯ <redacted session title>
+    31 minutes ago · HEAD · 476.9KB
+
+  Ctrl+A to show all projects · Ctrl+B to only show current branch · Space to
+  preview · Ctrl+R to rename · Type to search · Enter to resume · Esc to close

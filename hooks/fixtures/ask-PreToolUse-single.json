@@ -1,0 +1,31 @@
+{
+  "session_id": "00000000-0000-0000-0000-000000000000",
+  "transcript_path": "/tmp/t.jsonl",
+  "cwd": "/tmp/cwd",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "AskUserQuestion",
+  "tool_input": {
+    "questions": [
+      {
+        "question": "Pick a color?",
+        "header": "Color",
+        "options": [
+          {
+            "label": "Red",
+            "description": "warm red"
+          },
+          {
+            "label": "Green",
+            "description": "leafy green"
+          },
+          {
+            "label": "Blue",
+            "description": "cool blue"
+          }
+        ],
+        "multiSelect": false
+      }
+    ]
+  },
+  "tool_use_id": "toolu_fixture_single"
+}

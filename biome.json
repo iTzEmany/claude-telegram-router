@@ -1,0 +1,7 @@
+{
+  "files": {
+    "includes": ["**", "!node_modules", "!coverage", "!**/*.md"]
+  },
+  "formatter": { "indentStyle": "space", "indentWidth": 2 },
+  "linter": { "enabled": true }
+}

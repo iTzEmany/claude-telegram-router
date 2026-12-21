@@ -1,0 +1,50 @@
+
+✻ Sautéed for 3s · done 12:17 AM
+
+❯ Call the AskUserQuestion tool once with exactly two questions. Q1: "Pick
+  toppings?" header "Toppings", multiSelect true, 4 options: Cheese, Ham,
+  Olives, Basil (each with a short description). Q2: "Pick size?" header
+  "Size", multiSelect false, 3 options: Small, Medium, Large (each with a short
+  description). Do nothing else.
+
+● Answered Claude's questions:
+  ⎿  · Pick toppings? → Cheese, Olives
+     · Pick size? → Medium
+
+● Hai scelto:
+  - Toppings: Cheese, Olives
+  - Size: Medium
+
+  Non ho fatto altro.
+
+✻ Sautéed for 2s · done 12:18 AM
+
+❯ Call the AskUserQuestion tool once with exactly one question: "Pick a fruit?"
+  header "Fruit", single choice, 3 options: Apple, Pear, Plum (each with a
+  short description). Do nothing else.
+
+● Answered Claude's questions:
+  ⎿  · Pick a fruit? → hello world
+
+● Alla domanda «Pick a fruit?» hai risposto con un testo libero: «hello world»,
+  che non corrisponde a Apple, Pear o Plum. Non ho fatto altro. Se volevi una
+  delle tre opzioni, dimmelo e la registro.
+
+✻ Crunched for 2s · done 12:19 AM
+
+❯ Call the AskUserQuestion tool once with exactly two questions. Q1: "Pick
+  toppings?" header "Toppings", multiSelect true, 4 options: Cheese, Ham,
+  Olives, Basil (each with a short description). Q2: "Pick size?" header
+  "Size", multiSelect false, 3 options: Small, Medium, Large (each with a short
+  description). Do nothing else.
+
+────────────────────────────────────────────────────────────────────────────────
+  Ask  Toppings ✔   Size ✔   Submit
+
+  Toppings:  Cheese, extra
+  Size:      Large
+
+  ❯ 1. Submit answers
+    2. Cancel
+
+  ↑/↓ to navigate · ←/→ to switch · enter to select · esc to cancel

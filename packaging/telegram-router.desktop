@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Telegram Router
+Comment=Start the Telegram router and its top-bar indicator
+Exec=/usr/bin/python3 @REPO@/packaging/tray.py --launch
+Icon=@REPO@/packaging/icons/telegram-router.svg
+Terminal=false
+Categories=Network;
+X-Telegram-Router-Managed=true

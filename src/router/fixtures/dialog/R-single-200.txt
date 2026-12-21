@@ -1,0 +1,51 @@
+
+ ▐▛███▛█   Claude Code v2.1.347
+▝▜██████▀  Haiku 5.5 · Claude API
+ ▝▝   ▝▝   ~/x
+
+
+❯ Call the AskUserQuestion tool once with exactly one question: "Pick a color?" header "Color", single choice (multiSelect false), 3 options: Red (description "warm red"), Green (description "leafy
+  green"), Blue (description "cool blue"). Do nothing else.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Ask · Color
+
+  │ Pick a color?
+  ❯ 1. Red
+       warm red
+    2. Green
+       leafy green
+    3. Blue
+       cool blue
+    4. Type something else
+
+  ↑/↓ to navigate · enter to select · esc to cancel
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

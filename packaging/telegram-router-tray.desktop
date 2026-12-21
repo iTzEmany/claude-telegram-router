@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Telegram Router Tray
+Exec=/usr/bin/python3 @REPO@/packaging/tray.py
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=5
+X-Telegram-Router-Managed=true

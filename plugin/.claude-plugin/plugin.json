@@ -1,0 +1,5 @@
+{
+  "name": "tgrouter",
+  "version": "0.0.1",
+  "description": "Per-chat channel plugin that talks to the local router over a unix socket"
+}

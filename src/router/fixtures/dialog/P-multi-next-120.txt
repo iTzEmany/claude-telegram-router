@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Ask  Top ✔   Color   Size   Submit
+
+  Pick toppings?
+    1. [✔] Cheese
+           Mild melted cheese topping
+    2. [ ] Olives
+           Sliced black or green olives
+    3. [ ] Ham
+           Cooked ham slices                       
+    4. [ ] Type something else                                                                                        
+  ❯    Next                                                                                                             
+
+  ↑/↓ to navigate · enter to confirm · esc to cancel                                                                    
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────── spike ─

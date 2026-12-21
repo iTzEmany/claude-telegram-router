@@ -1,0 +1,5 @@
+- [ ] write the hook
+- [x] record goldens
+    - [X] nested done
+    - [ ] nested open
+- plain item

@@ -1,0 +1,38 @@
+{
+  "env": {
+    "DUMMY": "1"
+  },
+  "permissions": {
+    "defaultMode": "plan"
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "@HOME@/.claude/scripts/other-stop.sh",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "@HOME@/.claude/hooks/telegram-mirror.py",
+            "timeout": 15,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "@HOME@/.claude/scripts/context.sh post",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

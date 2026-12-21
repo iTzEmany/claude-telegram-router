@@ -1,0 +1,33 @@
+{"type":"summary","summary":"SECRET_SUMMARY_LINE"}
+{"type": "user", "message": {"role": "user", "content": "<task-notification>\n<task-id>a1</task-id>\n<result>SECRET_TASK_RESULT</result>\n</task-notification>"}}
+{"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": "<system-reminder>SECRET_REMINDER</system-reminder>"}]}}
+{"type": "user", "message": {"role": "user", "content": "Another Claude session sent a message: SECRET_PEER"}}
+{"type": "user", "message": {"role": "user", "content": "<agent-message from=\"x\">SECRET_AGENT</agent-message>"}}
+{"type": "user", "message": {"role": "user", "content": "<bash-input>ls -la</bash-input>"}}
+{"type": "user", "message": {"role": "user", "content": "<bash-stdout>SECRET_BASH_OUT</bash-stdout><bash-stderr></bash-stderr>"}}
+{"type": "user", "message": {"role": "user", "content": "<bash-stderr>SECRET_BASH_ERR</bash-stderr>"}}
+{"type": "user", "message": {"role": "user", "content": "<command-name>/model</command-name>"}}
+{"type": "user", "message": {"role": "user", "content": "<local-command-stdout>SECRET_LOCAL_OUT</local-command-stdout>"}}
+{"type": "user", "message": {"role": "user", "content": "<local-command-stderr>SECRET_LOCAL_ERR</local-command-stderr>"}}
+{"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": "[Request interrupted by user]"}]}}
+{"type":"user","message":{"role":"user","content":"Prima domanda dal terminale"}}
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"thinking","thinking":"SECRET_THINKING"},{"type":"text","text":"Risposta uno"},{"type":"tool_use","id":"t1","name":"Bash","input":{"command":"SECRET_TOOL_INPUT"}}]}}
+{"type":"user","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t1","content":"SECRET_TOOL_OUTPUT"}]}}
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"text","text":"Dopo il comando"}]}}
+{"type":"user","isMeta":true,"message":{"role":"user","content":"SECRET_META_NOTICE"}}
+{"type":"user","isMeta":true,"origin":{"kind":"channel","server":"plugin:tgrouter:tgrouter"},"message":{"role":"user","content":"<channel source=\"plugin:tgrouter:tgrouter\" message_id=\"5\">Domanda dal telefono</channel>"}}
+{"type":"assistant","isSidechain":true,"message":{"role":"assistant","content":[{"type":"text","text":"SECRET_SIDECHAIN"}]}}
+{"type":"user","isSidechain":true,"message":{"role":"user","content":"SECRET_SIDECHAIN_PROMPT"}}
+{"type":"user","isCompactSummary":true,"message":{"role":"user","content":"SECRET_COMPACT_SUMMARY"}}
+{"type": "user", "origin": {"kind": "task-notification"}, "message": {"role": "user", "content": "SECRET_ORIGIN_TASK plain text"}}
+{"type": "user", "origin": {"kind": "peer"}, "message": {"role": "user", "content": "SECRET_ORIGIN_PEER plain text"}}
+{"type": "user", "message": {"role": "user", "content": "<local-command-caveat>SECRET_CAVEAT</local-command-caveat>"}}
+{"type": "user", "message": {"role": "user", "content": "<command-message>pilot</command-message>\n<command-name>/pilot</command-name>\n<command-args>fai SLASHARG</command-args>"}}
+{"type": "user", "message": {"role": "user", "content": "<command-message>SECRET_NONAME</command-message>"}}
+{"type": "user", "isMeta": true, "origin": {"kind": "channel"}, "message": {"role": "user", "content": "<channel source=\"plugin:tgrouter:tgrouter\" chat_id=\"-1001234567890\" router_notice=\"connected\">SECRET_NOTICE</channel>"}}
+{"type": "user", "isMeta": true, "origin": {"kind": "channel"}, "message": {"role": "user", "content": "<channel source=\"plugin:tgrouter:tgrouter\" chat_id=\"-1001234567890\" user_id=\"987654321\" message_id=\"6\">Con id</channel>"}}
+{"type": "assistant", "message": {"model": "<synthetic>", "role": "assistant", "content": [{"type": "text", "text": "SECRET_SYNTHETIC"}]}}
+{"type": "assistant", "isApiErrorMessage": true, "message": {"role": "assistant", "content": [{"type": "text", "text": "SECRET_APIERR"}]}}
+{not json
+["SECRET_ARRAY"]
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"redacted_thinking","data":"SECRET_REDACTED"},{"type":"text","text":"Fine"}]}}

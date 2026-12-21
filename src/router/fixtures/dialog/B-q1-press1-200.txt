@@ -1,0 +1,50 @@
+
+ ▐▛███▛█   Claude Code v2.1.347
+▝▜██████▀  Haiku 5.5 · Claude API
+ ▝▝   ▝▝   ~/x
+
+
+❯ Call the AskUserQuestion tool once with exactly one question: "Pick a color?" header "Color", single choice (multiSelect false), 3 options: Red (description "warm red"), Green (description "leafy
+  green"), Blue (description "cool blue"). Do nothing else.
+
+● Answered Claude's questions:
+  ⎿  · Pick a color? → Green
+
+● Hai scelto Green (verde foglia). Non ho fatto altro.
+
+✻ Sautéed for 3s · done 12:17 AM
+
+❯ Call the AskUserQuestion tool once with exactly two questions. Q1: "Pick toppings?" header "Toppings", multiSelect true, 4 options: Cheese, Ham, Olives, Basil (each with a short description). Q2:
+  "Pick size?" header "Size", multiSelect false, 3 options: Small, Medium, Large (each with a short description). Do nothing else.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Ask  Toppings ✔   Size   Submit
+
+  Pick toppings?
+  ❯ 1. [✔] Cheese
+           Classic mozzarella
+    2. [ ] Ham
+           Cooked ham slices
+    3. [ ] Olives
+           Black olives
+    4. [ ] Basil
+           Fresh basil leaves
+    5. [ ] Type something else
+       Next
+
+  ↑/↓ to navigate · ←/→ to switch · space to toggle · esc to cancel

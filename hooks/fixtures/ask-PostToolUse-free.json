@@ -1,0 +1,63 @@
+{
+  "session_id": "00000000-0000-0000-0000-000000000000",
+  "transcript_path": "/tmp/t.jsonl",
+  "cwd": "/tmp/cwd",
+  "hook_event_name": "PostToolUse",
+  "tool_name": "AskUserQuestion",
+  "tool_input": {
+    "questions": [
+      {
+        "question": "Pick a fruit?",
+        "header": "Fruit",
+        "options": [
+          {
+            "label": "Apple",
+            "description": "Crisp and sweet"
+          },
+          {
+            "label": "Pear",
+            "description": "Soft and juicy"
+          },
+          {
+            "label": "Plum",
+            "description": "Tart and small"
+          }
+        ],
+        "multiSelect": false
+      }
+    ],
+    "answers": {
+      "Pick a fruit?": "hello world"
+    },
+    "annotations": {}
+  },
+  "tool_response": {
+    "questions": [
+      {
+        "question": "Pick a fruit?",
+        "header": "Fruit",
+        "options": [
+          {
+            "label": "Apple",
+            "description": "Crisp and sweet"
+          },
+          {
+            "label": "Pear",
+            "description": "Soft and juicy"
+          },
+          {
+            "label": "Plum",
+            "description": "Tart and small"
+          }
+        ],
+        "multiSelect": false
+      }
+    ],
+    "answers": {
+      "Pick a fruit?": "hello world"
+    },
+    "annotations": {}
+  },
+  "tool_use_id": "toolu_fixture_free",
+  "duration_ms": 1
+}

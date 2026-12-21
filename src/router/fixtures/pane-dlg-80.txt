@@ -1,0 +1,49 @@
+  24. Sea cucumbers help keep the seafloor clean by processing sediment.
+  25. Wind-driven spray creates rainbows over the foam of breaking waves.
+  26. The sea absorbs and releases heat slowly, moderating the climate of nearby
+      land.
+  27. Beachcombers often find sea glass, the remnants of bottles worn smooth by
+      water.
+  28. Rough seas can make even experienced sailors seasick.
+  29. Some seals rest on rocky shores, basking in the sun between fishing trips.
+  30. Sea spray and salt crystals can coat windows and paint along the coast.
+  31. Undersea cables carry most of the world's international internet traffic.
+  32. Sea urchins graze on algae and can shape entire underwater landscapes.
+  33. Sand dunes along the coast are built and shaped by sea winds.
+  34. Fishermen mend their nets on the dock while waiting for the tide to turn.
+  35. Sea turtles return to the same beaches where they hatched to lay their
+      eggs.
+  36. Currents can carry debris across entire oceans over many years.
+  37. The horizon at sea looks sharp and endless, with no hills or trees to
+      break it.
+  38. Coastal erosion is accelerating in many regions due to storms and rising
+      water.
+  39. Children often build sandcastles at the water's edge, racing the incoming
+      tide.
+  40. The sea continues to hold secrets that scientists are only beginning to
+      uncover.
+
+✻ Cogitated for 8s · done 2:35 AM
+
+❯ Use the Bash tool to run exactly: mkdir t7newdir
+
+● Creating directory t7newdir
+  ⎿  $ mkdir t7newdir
+
+────────────────────────────────────────────────────────────────────────────────
+ Bash command
+ Tip: auto mode handles these prompts for you — choose "switch to auto mode"
+ below
+ Create directory t7newdir
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+ mkdir t7newdir
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+ Do you want to proceed?
+ ❯ 1. Yes
+   2. Yes, and always allow access to
+      /tmp/x/work from
+      this project
+   3. Yes, and switch to auto mode · auto mode handles these prompts for you
+   4. No
+
+ Esc to cancel · Tab to amend

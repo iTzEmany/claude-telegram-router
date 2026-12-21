@@ -1,0 +1,47 @@
+{
+  "v": 1,
+  "forms": [
+    {
+      "id": "svxp1",
+      "pid": 7,
+      "threadId": 5,
+      "qs": [
+        {
+          "def": {
+            "question": "Quale database?",
+            "options": ["Postgres", "SQLite", "Altro db"]
+          },
+          "chosen": []
+        },
+        {
+          "def": {
+            "question": "Quali piattaforme?",
+            "options": ["Linux", "macOS", "Windows"],
+            "multiSelect": true
+          },
+          "chosen": [0, 2]
+        },
+        {
+          "def": { "question": "Ambiente?", "options": ["dev", "prod"] },
+          "chosen": [1],
+          "answer": "b",
+          "shown": "b"
+        },
+        {
+          "def": {
+            "question": "Nome del servizio?",
+            "options": ["api", "web"]
+          },
+          "chosen": [],
+          "answer": ": billing",
+          "shown": "✏️ billing",
+          "full": "billing"
+        }
+      ],
+      "mid": 101,
+      "at": 1000
+    }
+  ],
+  "pending": [],
+  "applied": ["q1", "q2", "q3", "q4"]
+}

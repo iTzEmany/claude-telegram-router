@@ -1,0 +1,50 @@
+
+❯ Call the AskUserQuestion tool once with exactly one question: "Pick a fruit?"
+  header "Fruit", single choice, 3 options: Apple, Pear, Plum (each with a
+  short description). Do nothing else.
+
+● Answered Claude's questions:
+  ⎿  · Pick a fruit? → hello world
+
+● Alla domanda «Pick a fruit?» hai risposto con un testo libero: «hello world»,
+  che non corrisponde a Apple, Pear o Plum. Non ho fatto altro. Se volevi una
+  delle tre opzioni, dimmelo e la registro.
+
+✻ Crunched for 2s · done 12:19 AM
+
+❯ Call the AskUserQuestion tool once with exactly two questions. Q1: "Pick
+  toppings?" header "Toppings", multiSelect true, 4 options: Cheese, Ham,
+  Olives, Basil (each with a short description). Q2: "Pick size?" header
+  "Size", multiSelect false, 3 options: Small, Medium, Large (each with a short
+  description). Do nothing else.
+
+● Answered Claude's questions:
+  ⎿  · Pick toppings? → Cheese, extra
+     · Pick size? → Large
+
+● Hai risposto:
+  - Toppings: «Cheese, extra» (Cheese più un testo libero «extra», che non
+    corrisponde a Ham, Olives o Basil)
+  - Size: Large
+
+  Non ho fatto altro. Se «extra» significa altro condimento o una quantità
+  maggiore di formaggio, dimmelo.
+
+✻ Baked for 3s · done 12:20 AM
+
+❯ Call the AskUserQuestion tool once with exactly two questions. Q1: "Pick a
+  pet?" header "Pet", single choice, options: Cat, Dog (with descriptions). Q2:
+  "Pick a car?" header "Car", single choice, options: Fiat, Audi (with
+  descriptions). Do nothing else.
+
+────────────────────────────────────────────────────────────────────────────────
+  Ask  Pet   Car   Submit
+
+  Pick a pet?
+  ❯ 1. Cat
+       Independent and quiet
+    2. Dog
+       Loyal and playful
+    3. Type something else
+
+  ↑/↓ to navigate · ←/→ to switch · enter to select · esc to cancel

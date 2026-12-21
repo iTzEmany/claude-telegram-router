@@ -1,0 +1,50 @@
+
+ ▐▛███▛█   Claude Code v2.1.347
+▝▜██████▀  Haiku 5.5 · Claude API
+ ▝▝   ▝▝   ~/x
+
+
+❯ Use the AskUserQuestion tool right now with exactly this and nothing else: ONE question 'Pick toppings?' header 'Toppings', multiSelect true, options Cheese, Olives, Ham (short descriptions). Do
+  not answer anything afterwards.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Ask · Toppings
+
+  Pick toppings?
+    1. [✔] Cheese
+           Mozzarella, classic and mild
+    2. [ ] Olives
+           Black or green, salty and briny
+    3. [✔] Ham
+           Thin-sliced cooked ham
+    4. [ ] Type something else
+  ❯    Submit
+
+  ↑/↓ to navigate · enter to confirm · esc to cancel

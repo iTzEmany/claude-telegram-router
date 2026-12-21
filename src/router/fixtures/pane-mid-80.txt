@@ -1,0 +1,50 @@
+  15. The Atlantic Ocean is growing wider by a few centimeters each year.
+  16. Salt in seawater comes largely from rocks weathered on land and carried
+      down rivers.
+  17. Hydrothermal vents on the seafloor support ecosystems that do not depend
+      on sunlight.
+  18. Rip currents can pull even strong swimmers away from the shore quickly.
+  19. Sailors have relied on ocean currents and winds for centuries to cross
+      vast distances.
+  20. Sea turtles can travel thousands of kilometers during their migrations.
+  21. The seafloor contains mountain ranges longer than any found on land.
+  22. Kelp forests grow fast and provide habitat for countless fish and
+      invertebrates.
+  23. Plastic pollution has been found in even the most remote parts of the
+      ocean.
+  24. Mangroves along coastlines protect shores from erosion and storm surges.
+  25. Manta rays can glide through the water for long distances with very little
+      effort.
+  26. Tsunamis can travel across open ocean at speeds comparable to a jet
+      airplane.
+  27. Water temperature and salinity vary with depth, forming distinct layers.
+  28. The ocean has inspired countless myths, songs, and works of literature.
+  29. Many fish species change their sex during their lifetimes.
+  30. Sea ice forms in polar oceans and reflects sunlight back into space.
+  31. Dolphins often hunt cooperatively, herding fish into tight groups.
+  32. The average depth of the ocean is about 3,700 meters.
+  33. Mariners once navigated by reading stars, wind, and swell patterns.
+  34. Upwelling brings nutrient-rich water to the surface and fuels rich
+      fisheries.
+  35. Jellyfish have existed in the oceans for hundreds of millions of years.
+  36. Ocean acidification threatens shell-forming organisms such as clams and
+      corals.
+  37. Remote-controlled submarines have revealed species never before seen by
+      scientists.
+  38. Storm surges can flood coastal cities far inland.
+  39. Coastal wetlands store large amounts of carbon in their soils.
+  40. The ocean remains one of the least explored environments on Earth.
+
+✻ Worked for 7s · done 2:35 AM
+
+❯ <redacted prompt>
+
+✻ Synthesizing…
+  ⎿  Tip: Use Plan Mode to prepare for a complex request before making changes.
+     Press shift+tab twice to enable.
+● full  $0.01  last $0.00  14s                Alpha   Bravo  Chart  Details [-]
+
+────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · esc to interrupt · ← 1 agent

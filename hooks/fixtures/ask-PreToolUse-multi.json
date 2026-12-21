@@ -1,0 +1,54 @@
+{
+  "session_id": "00000000-0000-0000-0000-000000000000",
+  "transcript_path": "/tmp/t.jsonl",
+  "cwd": "/tmp/cwd",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "AskUserQuestion",
+  "tool_input": {
+    "questions": [
+      {
+        "question": "Pick toppings?",
+        "header": "Toppings",
+        "options": [
+          {
+            "label": "Cheese",
+            "description": "Classic mozzarella"
+          },
+          {
+            "label": "Ham",
+            "description": "Cooked ham slices"
+          },
+          {
+            "label": "Olives",
+            "description": "Black olives"
+          },
+          {
+            "label": "Basil",
+            "description": "Fresh basil leaves"
+          }
+        ],
+        "multiSelect": true
+      },
+      {
+        "question": "Pick size?",
+        "header": "Size",
+        "options": [
+          {
+            "label": "Small",
+            "description": "Single serving"
+          },
+          {
+            "label": "Medium",
+            "description": "Two servings"
+          },
+          {
+            "label": "Large",
+            "description": "Sharing size"
+          }
+        ],
+        "multiSelect": false
+      }
+    ]
+  },
+  "tool_use_id": "toolu_fixture_multi"
+}

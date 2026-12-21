@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tgrouter": {
+      "command": "bun",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/../src/plugin/main.ts"]
+    }
+  }
+}
