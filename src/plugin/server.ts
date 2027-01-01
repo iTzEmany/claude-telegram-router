@@ -105,7 +105,7 @@ export function createMcpServer(
   client: Pick<RouterClient, "call" | "permissionRequest">,
 ): Server {
   const mcp = new Server(
-    { name: CHANNEL_SOURCE, version: "0.0.1" },
+    { name: CHANNEL_SOURCE, version: "0.1.0" },
     {
       capabilities: {
         tools: {},
